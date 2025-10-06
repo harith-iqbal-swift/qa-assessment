@@ -1,0 +1,13 @@
+{
+  "name": "iv-swift",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2"
+  },
+  "scripts": {
+    "test": "playwright test --ui"
+  }
+}
